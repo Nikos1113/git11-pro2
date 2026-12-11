@@ -6,11 +6,11 @@ public class Main {
             int[] array1 = new int[5];
             int sum = 0;
 
-            array1[0] = 10;
-            array1[1] = 5;
+            array1[0] = 43;
+            array1[1] = 57;
             array1[2] = 35;
             array1[3] = 47;
-            array1[4] = 22;
+            array1[4] = 82;
 
             for (int i = 0; i < 5; i++){
                 sum += array1[i];
