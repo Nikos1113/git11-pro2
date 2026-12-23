@@ -7,6 +7,10 @@ public class HandlingFinancialBenefits {
     private int rentalExpenses;
     private int gains;
 
+    public HandlingFinancialBenefits(){
+
+    }
+
     public HandlingFinancialBenefits(int monthlyIncome, int superMarketExpenses, int electricityExpenses, int rentalExpenses){
         this.monthlyIncome = monthlyIncome;
         this.superMarketExpenses = superMarketExpenses;
