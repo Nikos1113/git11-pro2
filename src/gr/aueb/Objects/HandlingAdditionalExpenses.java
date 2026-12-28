@@ -60,4 +60,24 @@ public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
 	public String toString(){
 		return "Monthly income: " + getMonthlyIncome() + "\n" + "Super Market: " + getSuperMarketExpenses() + "\n" + "Electricity: " + getElectricityExpenses() + "\n" + "Rental: " + getRentalExpenses() + "\n" + "Clubbing: " + getClubbingExpenses() + "\n" + "Beach Bars: " + getBeachBarExpenses() + "\n" + "Travelling: " + getTravellingAbroad();
 	}
+
+	public void cutClubs(){
+		setClubbingExpenses(0);
+	}
+
+	public void cutBeachBars(){
+		setBeachBarExpenses(0);
+	}
+
+	public void cutTravelling(){
+		setTravellingAbroad(0);
+	}
+
+	public void checking(int rental, int monthIncome){
+		if (rental <= (monthIncome) / 2){
+			cutClubs();
+			cutBeachBars();
+			cutTravelling();
+		}
+	}
 }

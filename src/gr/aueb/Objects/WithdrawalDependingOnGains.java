@@ -8,15 +8,10 @@ public class WithdrawalDependingOnGains {
 
             nikosFinancials.setMonthlyIncome(2000);
             nikosFinancials.setElectricityExpenses(300);
-            nikosFinancials.setRentalExpenses(900);
+            nikosFinancials.setRentalExpenses(1100);
             nikosFinancials.setSuperMarketExpenses(400);
 
-            ((HandlingAdditionalExpenses) nikosFinancials).setClubbingExpenses(150);
-            ((HandlingAdditionalExpenses) nikosFinancials).setBeachBarExpenses(145);
-            ((HandlingAdditionalExpenses) nikosFinancials).setTravellingAbroad(1000);
-
-            ((HandlingAdditionalExpenses) nikosFinancials).calculation();
-            System.out.println(((HandlingAdditionalExpenses) nikosFinancials).getGains());
+            ((HandlingAdditionalExpenses) nikosFinancials).checking(nikosFinancials.getMonthlyIncome(), nikosFinancials.getRentalExpenses());
             printAttributesForNikos(nikosFinancials);
         } catch (IllegalArgumentException e){
             System.err.println(e.getMessage());
