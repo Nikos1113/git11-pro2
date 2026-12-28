@@ -2,11 +2,23 @@ package gr.aueb.Objects;
 
 public class WithdrawalDependingOnGains {
     public static void main(String[] args) {
-        HandlingFinancialBenefits hfb = new HandlingFinancialBenefits(1500,500,600,600);
+        try {
+            HandlingFinancialBenefits hfb = new HandlingFinancialBenefits(1500, 500, 600, 600);
+            HandlingFinancialBenefits nikosFinancials = new HandlingAdditionalExpenses();
 
-        hfb.calculation();
+            nikosFinancials.setMonthlyIncome(2000);
+            nikosFinancials.setElectricityExpenses(300);
+            nikosFinancials.setRentalExpenses(900);
+            nikosFinancials.setSuperMarketExpenses(400);
 
-        hfb.withdraw(300);
-        System.out.println(hfb.getGains());
+            ((HandlingAdditionalExpenses) nikosFinancials).setClubbingExpenses(150);
+            ((HandlingAdditionalExpenses) nikosFinancials).setBeachBarExpenses(145);
+            ((HandlingAdditionalExpenses) nikosFinancials).setTravellingAbroad(1000);
+
+            ((HandlingAdditionalExpenses) nikosFinancials).calculation();
+            System.out.println(((HandlingAdditionalExpenses) nikosFinancials).getGains());
+        } catch (IllegalArgumentException e){
+            System.err.println(e.getMessage());
+        }
     }
 }

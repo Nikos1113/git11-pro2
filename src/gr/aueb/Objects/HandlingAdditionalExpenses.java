@@ -1,9 +1,9 @@
 package gr.aueb.Objects;
 
 public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
-	private int clubbingExpenses;
-	private int beachBarExpenses;
-	private int travellingAbroad;
+	protected int clubbingExpenses;
+	protected int beachBarExpenses;
+	protected int travellingAbroad;
 
 	public HandlingAdditionalExpenses(){
 		super();
@@ -18,14 +18,23 @@ public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
 	}
 
     public void setClubbingExpenses(int clubbingExpenses){
+		if (clubbingExpenses < 0){
+			throw new IllegalArgumentException("Cannot be negative");
+		}
         this.clubbingExpenses = clubbingExpenses;
     }
 
     public void setBeachBarExpenses(int beachBarExpenses){
+		if (beachBarExpenses < 0){
+			throw new IllegalArgumentException("Cannot be negative");
+		}
         this.beachBarExpenses = beachBarExpenses;
     }
 
     public void setTravellingAbroad(int travellingAbroad){
+		if (travellingAbroad < 0){
+			throw new IllegalArgumentException("Cannot be negative");
+		}
         this.travellingAbroad = travellingAbroad;
     }
 
@@ -34,4 +43,5 @@ public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
 		super.calculation();
 		gains = gains - clubbingExpenses - beachBarExpenses - travellingAbroad;
 	}
+
 }

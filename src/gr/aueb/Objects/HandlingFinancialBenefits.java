@@ -19,18 +19,30 @@ public class HandlingFinancialBenefits {
     }
 
     public void setMonthlyIncome(int monthlyIncome){
+        if (monthlyIncome < 0){
+            throw new IllegalArgumentException("Cannot be negative");
+        }
         this.monthlyIncome = monthlyIncome;
     }
 
     public void setSuperMarketExpenses(int superMarketExpenses){
+        if (superMarketExpenses < 0){
+            throw new IllegalArgumentException("Cannot be negative");
+        }
         this.superMarketExpenses = superMarketExpenses;
     }
 
     public void setElectricityExpenses(int electricityExpenses){
+        if (electricityExpenses < 0){
+            throw new IllegalArgumentException("Cannot be negative");
+        }
         this.electricityExpenses = electricityExpenses;
     }
 
     public void setRentalExpenses(int rentalExpenses){
+        if (rentalExpenses < 0){
+            throw new IllegalArgumentException("Cannot be negative");
+        }
         this.rentalExpenses = rentalExpenses;
     }
 
