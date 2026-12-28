@@ -17,8 +17,13 @@ public class WithdrawalDependingOnGains {
 
             ((HandlingAdditionalExpenses) nikosFinancials).calculation();
             System.out.println(((HandlingAdditionalExpenses) nikosFinancials).getGains());
+            printAttributesForNikos(nikosFinancials);
         } catch (IllegalArgumentException e){
             System.err.println(e.getMessage());
         }
+    }
+
+    public static void printAttributesForNikos(HandlingFinancialBenefits hfb){
+        System.out.println(hfb.toString());
     }
 }

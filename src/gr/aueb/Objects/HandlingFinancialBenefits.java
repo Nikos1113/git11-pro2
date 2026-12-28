@@ -50,6 +50,22 @@ public class HandlingFinancialBenefits {
         return gains;
     }
 
+    public int getMonthlyIncome(){
+        return monthlyIncome;
+    }
+
+    public int getSuperMarketExpenses(){
+        return superMarketExpenses;
+    }
+
+    public int getElectricityExpenses(){
+        return electricityExpenses;
+    }
+
+    public int getRentalExpenses(){
+        return rentalExpenses;
+    }
+
     public void calculation(){
         gains = monthlyIncome - electricityExpenses - rentalExpenses - superMarketExpenses;
     }
@@ -58,5 +74,9 @@ public class HandlingFinancialBenefits {
         if (gains < 0){
             gains += balance;
         }
+    }
+
+    public String toString(){
+        return "Monthly income: " + getMonthlyIncome() + "\n" + "Super Market: " + getSuperMarketExpenses() + "\n" + "Electricity: " + getElectricityExpenses() + "\n" + "Rental: " + getRentalExpenses();
     }
 }

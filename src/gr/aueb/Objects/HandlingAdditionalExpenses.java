@@ -38,10 +38,26 @@ public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
         this.travellingAbroad = travellingAbroad;
     }
 
+	public int getClubbingExpenses(){
+		return clubbingExpenses;
+	}
+
+	public int getBeachBarExpenses(){
+		return beachBarExpenses;
+	}
+
+	public int getTravellingAbroad(){
+		return travellingAbroad;
+	}
+
 	@Override
 	public void calculation() {
 		super.calculation();
 		gains = gains - clubbingExpenses - beachBarExpenses - travellingAbroad;
 	}
 
+	@Override
+	public String toString(){
+		return "Monthly income: " + getMonthlyIncome() + "\n" + "Super Market: " + getSuperMarketExpenses() + "\n" + "Electricity: " + getElectricityExpenses() + "\n" + "Rental: " + getRentalExpenses() + "\n" + "Clubbing: " + getClubbingExpenses() + "\n" + "Beach Bars: " + getBeachBarExpenses() + "\n" + "Travelling: " + getTravellingAbroad();
+	}
 }
