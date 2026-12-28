@@ -5,7 +5,7 @@ public class HandlingFinancialBenefits {
     private int superMarketExpenses;
     private int electricityExpenses;
     private int rentalExpenses;
-    private int gains;
+    protected int gains;
 
     public HandlingFinancialBenefits(){
 
