@@ -73,11 +73,21 @@ public class HandlingAdditionalExpenses extends HandlingFinancialBenefits{
 		setTravellingAbroad(0);
 	}
 
-	public void checking(int rental, int monthIncome){
-		if (rental <= (monthIncome) / 2){
+	public void checking() {
+		if (getRentalExpenses() > (getMonthlyIncome() / 2)) {
 			cutClubs();
 			cutBeachBars();
 			cutTravelling();
+		}
+
+		else if (getRentalExpenses() == (getMonthlyIncome()/2)){
+			setTravellingAbroad(100);
+			cutBeachBars();
+			cutClubs();
+		}
+
+		else {
+			return;
 		}
 	}
 }
